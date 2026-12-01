@@ -50,7 +50,7 @@ export function DressCode() {
             height={800}
             sizes="140px"
             // The drawing has an off-white background; multiply blends it into the section.
-            className="mx-auto h-64  mix-blend-multiply"
+            className="mx-auto h-64 w-auto mix-blend-multiply"
           />
           <p className="mt-4 text-lg">{dressCode.women.label}</p>
         </Reveal>
@@ -62,7 +62,7 @@ export function DressCode() {
             height={800}
             sizes="140px"
             // The drawing has an off-white background; multiply blends it into the section.
-            className="mx-auto h-70 mix-blend-multiply top-0"
+            className="mx-auto h-70 w-auto mix-blend-multiply top-0"
           />
           <p className="mt-4 mb-4 text-lg">{dressCode.men.label}</p>
         </Reveal>
