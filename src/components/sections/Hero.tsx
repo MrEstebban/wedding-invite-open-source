@@ -12,13 +12,13 @@ export function Hero() {
       <Reveal className="relative z-10 pt-[16svh] text-center">
         <h1 className="font-script text-6xl leading-tight drop-shadow-lg sm:text-7xl">
           {event.couple.partner1}
-          <span className="block text-4xl">&amp;</span>
+          <span className="block text-4xl">y</span>
           {event.couple.partner2}
         </h1>
       </Reveal>
 
       <Reveal delay={300} className="relative z-10 pb-[max(3rem,env(safe-area-inset-bottom))] text-center">
-        <p className="font-sans text-sm tracking-[0.35em]">{formatShortDate()}</p>
+        {/*<p className="text-3xl tracking-[0.35em]">{formatShortDate()}</p>*/}
         <span className="mt-6 block animate-bounce text-xl" aria-hidden="true">
           ↓
         </span>

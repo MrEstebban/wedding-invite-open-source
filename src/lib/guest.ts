@@ -41,7 +41,7 @@ export const STATUS_LABELS: Record<GuestStatus, string> = {
   declined: "No asistirá",
 };
 
-const DEFAULT_GREETING = "Querido(a)";
+const DEFAULT_GREETING = "Apreciado(a)";
 
 export interface Guest {
   rowNumber: number;

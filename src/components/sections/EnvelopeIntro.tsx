@@ -41,7 +41,7 @@ export function EnvelopeIntro({ guest }: { guest: PublicGuest }) {
 
   if (!visible) return null;
 
-  const initials = `${event.couple.partner1[0]}&${event.couple.partner2[0]}`;
+  const initials = `${event.couple.partner1[0]}y${event.couple.partner2[0]}`;
 
   return (
     <div className="envelope fixed inset-0 z-40" data-phase={phase}>
@@ -64,9 +64,9 @@ export function EnvelopeIntro({ guest }: { guest: PublicGuest }) {
         </span>
 
         <span className="absolute inset-x-0 bottom-[22%] z-10 block px-6 text-center">
-          <span className="block font-serif text-2xl sm:text-3xl">{guest.name}</span>
-          <span className="mt-2 block font-serif text-lg capitalize">{peopleLabel(guest.maxGuests)}</span>
-          <span className="mt-8 block animate-pulse font-sans text-xs tracking-[0.3em] uppercase opacity-80">
+          <span className="block font-serif text-3xl sm:text-3xl">{guest.name}</span>
+          {/*<span className="mt-2 block font-serif text-lg capitalize">{peopleLabel(guest.maxGuests)}</span>*/}
+          <span className="mt-8 block animate-pulse text-2xl tracking-[0.3em] uppercase opacity-80">
             Toca para abrir
           </span>
         </span>
