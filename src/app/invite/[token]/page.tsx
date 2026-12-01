@@ -35,8 +35,8 @@ export default async function InvitePage({ params }: InvitePageProps) {
         <Hero />
         <Countdown guest={publicGuest} />
         <Quote />
-        <Parents />
         <Venues />
+        <Parents />
         <DressCode />
         <Rsvp token={token} guest={publicGuest} />
       </main>

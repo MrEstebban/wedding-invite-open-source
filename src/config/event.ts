@@ -79,7 +79,7 @@ export const event: EventConfig = {
     note: "Nos reservamos el blanco para la novia y el morado para el novio.",
     reservedColors: {
       text: "Te pedimos evitar el morado, el amarillo y cualquiera de sus tonos derivados.",
-      swatches: ["#4f2d7f", "#8c6bb8", "#bdb0d0", "#e5b62e", "#f7c932", "#fceea8"],
+      swatches: ["#fff", "#4f2d7f", "#8c6bb8", "#bdb0d0", "#e5b62e", "#f7c932", "#fceea8"],
     },
     women: { label: "Mujeres: Vestido de cóctel (a la rodilla) o vestido de gala", image: "/images/dress-women3.png" },
     men: { label: "Hombres: traje, corbata opcional", image: "/images/dress-man.png" },
