@@ -45,18 +45,26 @@ export function DressCode() {
         <Reveal delay={150}>
           <Image
             src={dressCode.women.image}
-            alt="Ilustración de un vestido de cóctel"
+            alt="Ilustración de un vestido de cóctel mujer"
             width={345}
             height={800}
             sizes="140px"
             // The drawing has an off-white background; multiply blends it into the section.
-            className="mx-auto h-64 w-auto mix-blend-multiply"
+            className="mx-auto h-64  mix-blend-multiply"
           />
           <p className="mt-4 text-lg">{dressCode.women.label}</p>
         </Reveal>
         <Reveal delay={300}>
-          <SuitFigure />
-          <p className="mt-4 text-lg">{dressCode.men.label}</p>
+          <Image
+            src={dressCode.men.image}
+            alt="Ilustración de un vestido de cóctel hombre"
+            width={345}
+            height={800}
+            sizes="140px"
+            // The drawing has an off-white background; multiply blends it into the section.
+            className="mx-auto h-70 mix-blend-multiply top-0"
+          />
+          <p className="mt-4 mb-4 text-lg">{dressCode.men.label}</p>
         </Reveal>
       </div>
     </SectionShell>

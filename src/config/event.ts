@@ -24,7 +24,7 @@ export interface EventConfig {
   /** Último momento en que los invitados pueden confirmar o cambiar su respuesta. */
   rsvpDeadline: string;
   music: { src: string };
-  images: { hero: string; quote: string };
+  images: { hero: string; quote: string, quote_2: string };
   quote: { text: string; author?: string };
   parents: { title: string; names: string[] }[];
   venues: Venue[];
@@ -33,20 +33,21 @@ export interface EventConfig {
     note: string;
     reservedColors: { text: string; swatches: string[] };
     women: { label: string; image: string };
-    men: { label: string };
+    men: { label: string; image: string };
   };
 }
 
 export const event: EventConfig = {
-  locale: "es-MX",
-  timeZone: "America/Mexico_City",
+  locale: "es-CO",
+  timeZone: "America/Bogota",
   couple: { partner1: "Tefy", partner2: "Mario" },
-  date: "2026-12-31T20:00:00-06:00",
-  rsvpDeadline: "2026-12-31T23:59:59-06:00",
-  music: { src: "/audio/song.mp3" },
+  date: "2027-01-23T20:00:00-06:00",
+  rsvpDeadline: "2026-12-25T23:59:59-06:00",
+  music: { src: "/audio/song.mpeg" },
   images: {
-    hero: "/images/hero.jpeg",
-    quote: "/images/quote.png",
+    hero: "/images/Foto_portada.jpg",
+    quote: "/images/Frase_principal.jpg",
+    quote_2: "/images/imagen_Texto_biblico.png",
   },
   quote: {
     text: "Cuando te das cuenta de que quieres pasar el resto de tu vida con alguien, deseas que el resto de tu vida comience cuanto antes.",
@@ -58,19 +59,19 @@ export const event: EventConfig = {
   venues: [
     {
       icon: "kingdomHall",
-      time: "08:00 pm",
+      time: "02:00 pm",
       title: "Conferencia Bíblica",
       place: "Salón del Reino de los Testigos de Jehová",
-      address: "Av. Hidalgo 120, Centro, La Piedad",
-      mapUrl: "https://maps.google.com/?q=Salon+del+Reino+La+Piedad",
+      address: "Cl. 16 # 12A-03, Duitama, Boyacá",
+      mapUrl: "https://maps.app.goo.gl/3566i6a7C4rEouUh8",
     },
     {
       icon: "glasses",
-      time: "09:00 pm",
+      time: "05:00 pm",
       title: "Recepción",
-      place: "Salón Terraza Magnolias",
-      address: "Lázaro Cárdenas, 59374 La Piedad de Cabadas",
-      mapUrl: "https://maps.google.com/?q=Salon+Terraza+Magnolias+La+Piedad",
+      place: "Por confirmar",
+      address: "Por confirmar",
+      mapUrl: "",
     },
   ],
   dressCode: {
@@ -80,8 +81,8 @@ export const event: EventConfig = {
       text: "Te pedimos evitar el morado, el amarillo y cualquiera de sus tonos derivados.",
       swatches: ["#4f2d7f", "#8c6bb8", "#bdb0d0", "#e5b62e", "#f7c932", "#fceea8"],
     },
-    women: { label: "Mujeres: vestido de cóctel o gala", image: "/images/dress-women.png" },
-    men: { label: "Hombres: traje, corbata opcional" },
+    women: { label: "Mujeres: Vestido de cóctel (a la rodilla) o vestido de gala", image: "/images/dress-women3.png" },
+    men: { label: "Hombres: traje, corbata opcional", image: "/images/dress-man.png" },
   },
 };
 

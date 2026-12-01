@@ -153,7 +153,7 @@ export function RsvpForm({ token, guest: initialGuest, open, deadline }: RsvpFor
   return (
     <form onSubmit={handleSubmit} noValidate className="relative mt-8 space-y-4">
       <p className="text-lg text-ink-soft">
-        Hemos reservado {seats} {seats === 1 ? "lugar" : "lugares"} en tu honor.
+        Hemos reservado {seats} {seats === 1 ? "lugar" : "lugares"} en tu honor. Favor de confirmar asistencia a más tardar el {deadline}.
       </p>
       {responded && (
         <p className="rounded-lg bg-sunflower/70 px-4 py-3 font-sans text-xs text-ink">
